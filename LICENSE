@@ -1,0 +1,139 @@
+﻿NAIXONMOTION CONFIG - LICENCE D'UTILISATION GRATUITE / FREEWARE LICENSE
+Version 1.0 - 01/01/2027
+
+Copyright (c) 2026 Naixon. Tous droits réservés / All rights reserved.
+
+(English version below.)
+
+======================================================================
+FRANÇAIS
+======================================================================
+
+« Logiciel » désigne le programme NaixonMotion Config et sa documentation.
+« Auteur » désigne le titulaire du copyright ci-dessus.
+En installant ou en utilisant le Logiciel, vous acceptez cette licence.
+
+1. DROITS ACCORDÉS
+L'Auteur vous accorde gratuitement le droit, non exclusif et pour le monde
+entier :
+ a) d'installer et d'utiliser le Logiciel sur autant d'ordinateurs que vous
+    le souhaitez, à titre personnel ou professionnel ;
+ b) de copier et de partager gratuitement les fichiers d'installation
+    d'origine, sans les modifier et avec cette licence.
+
+2. VOS FICHIERS
+Les réglages, les programmes d'automate, les scripts et les autres fichiers
+que vous faites avec le Logiciel vous appartiennent. L'Auteur ne réclame aucun
+droit dessus.
+
+3. CODE SOURCE
+Le code source n'est pas fourni. Cette licence ne donne aucun droit sur lui.
+
+4. LIMITES
+Sauf accord écrit de l'Auteur, vous ne pouvez pas :
+ a) vendre ou louer le Logiciel, ni faire payer sa distribution ;
+ b) modifier le Logiciel ou distribuer une version modifiée ;
+ c) décompiler ou désassembler le Logiciel ;
+ d) supprimer les mentions de copyright ou de licence.
+Ces limites ne s'appliquent pas aux actes que la loi vous autorise malgré une
+clause contraire.
+
+5. COMPOSANTS TIERS
+Le Logiciel contient des composants d'autres auteurs, listés avec leurs
+licences dans THIRD-PARTY-LICENSES.md. Chaque composant reste soumis à sa
+propre licence, qui l'emporte sur celle-ci pour ce composant.
+
+6. SÉCURITÉ
+Le Logiciel règle et commande des cartes qui pilotent des machines pouvant
+causer des blessures ou des dégâts graves. Vous devez vérifier les réglages et
+les programmes d'automate avant toute mise en marche, respecter les consignes
+de votre machine et disposer d'un arrêt d'urgence physique. Le Logiciel et
+l'automate de la carte ne sont pas des dispositifs de sécurité.
+
+7. ABSENCE DE GARANTIE
+Le Logiciel est fourni gratuitement, « en l'état ». Dans les limites permises
+par la loi, l'Auteur ne donne aucune garantie, expresse ou implicite,
+notamment d'absence d'erreurs ou d'adaptation à un usage particulier.
+
+8. RESPONSABILITÉ
+Dans les limites permises par la loi, l'Auteur n'est pas responsable des
+dommages liés à l'utilisation du Logiciel, notamment les dommages à une
+machine, un outil ou une pièce, les pertes de données et les pertes
+d'exploitation. Rien dans cette licence n'exclut une responsabilité que la
+loi interdit d'exclure, en particulier en cas de dommage corporel, ni les
+droits que la loi accorde aux consommateurs.
+
+9. FIN DE LA LICENCE
+Cette licence prend fin si vous ne la respectez pas. Vous devez alors cesser
+d'utiliser le Logiciel et en supprimer vos copies. Une version déjà obtenue
+reste soumise à la licence qui l'accompagnait.
+
+10. DROIT APPLICABLE
+Cette licence est soumise au droit français, sans priver un consommateur des
+protections obligatoires de son pays de résidence. En cas de différence entre
+les deux langues, la version française l'emporte.
+
+======================================================================
+ENGLISH
+======================================================================
+
+"Software" means the NaixonMotion Config program and its
+documentation. "Author" means the copyright holder named above. By installing
+or using the Software, you accept this license.
+
+1. RIGHTS GRANTED
+The Author grants you, free of charge, a non-exclusive, worldwide right to:
+ a) install and use the Software on as many computers as you wish, for
+    personal or professional purposes;
+ b) copy and share the original installation files free of charge, unmodified
+    and together with this license.
+
+2. YOUR FILES
+The settings, PLC programs, scripts and other files you make with the Software
+belong to you. The Author claims no rights over them.
+
+3. SOURCE CODE
+The source code is not provided. This license grants no rights to it.
+
+4. RESTRICTIONS
+Without the Author's written consent, you may not:
+ a) sell or rent the Software, or charge for its distribution;
+ b) modify the Software or distribute a modified version;
+ c) decompile or disassemble the Software;
+ d) remove copyright or license notices.
+These restrictions do not apply to acts that the law allows you despite any
+clause to the contrary.
+
+5. THIRD-PARTY COMPONENTS
+The Software contains components by other authors, listed with their licenses
+in THIRD-PARTY-LICENSES.md. Each component remains subject to its own
+license, which prevails over this one for that component.
+
+6. SAFETY
+The Software configures and commands boards that drive machines which can cause
+serious injury or damage. You must check the settings and the PLC programs
+before starting a machine, follow the instructions of your machine and have a
+physical emergency stop. The Software and the PLC of the board are not safety
+devices.
+
+7. NO WARRANTY
+The Software is provided free of charge, "as is". To the extent permitted by
+law, the Author gives no warranty, express or implied, including that the
+Software is free of errors or fit for a particular purpose.
+
+8. LIABILITY
+To the extent permitted by law, the Author is not liable for damage related
+to the use of the Software, including damage to a machine, a tool or a part,
+loss of data and loss of business. Nothing in this license excludes liability
+that cannot be excluded by law, in particular for personal injury, or the
+rights that the law grants to consumers.
+
+9. TERMINATION
+This license ends if you do not comply with it. You must then stop using the
+Software and delete your copies. A version you already obtained remains
+subject to the license that came with it.
+
+10. GOVERNING LAW
+This license is governed by French law, without depriving consumers of the
+mandatory protections of their country of residence. If the two languages
+differ, the French version prevails.
